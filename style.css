@@ -1,0 +1,263 @@
+
+
+/* @media screen and (max-width: 430px ) { */
+    
+    *{
+        padding: 0px;
+        margin: 0px;
+    }
+    .container{
+        background: #fff (white) ;
+        height: 120vh;
+        width: 100%vw;
+        background-color: #d7d6d4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 50px;
+    }
+    
+    .box{
+        height: 120vh;
+        width: 1300px;
+        background-color: #d7d6d4;
+    }
+    
+    .box1{
+         border-top: 1px solid black;
+         height: 150px;
+         width: 180px;
+         position: relative;
+    }
+    
+    p{
+        text-decoration: none ;
+        display: flex;
+        justify-content: center;
+        color: black;
+        font-family: 'Playfair Display', serif;
+        font-size: 30px;
+        font-weight: 400;
+        line-height: 1;
+        position: relative;
+        left: 17px;
+        top: 10px;
+        letter-spacing: 1px;
+    }
+    
+    
+    nav{
+        border-top: 1px solid black;
+        height: 35px;
+        width: 700px;
+        position: absolute;
+        left: 400px;
+        top: 50px;
+    }
+    
+    li{
+    
+        display: inline;
+        padding-right: 20px;
+        
+    }
+    
+    a{
+        text-decoration: none;
+        color: #333333;
+        font-family: 'Font Name', sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        line-height: 1.5;
+        letter-spacing: 4px;
+        word-spacing: 3px;
+        position: relative;
+        left: 90px;
+        top: 15px;
+        
+    }
+    
+    .num{
+        height: 100px;
+        width: 100px;
+        display: flex;
+        justify-content: center;
+        font-size: 13px;
+        letter-spacing: 2px;
+        position: relative;
+        left: 110px;
+        top: 15px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bold;
+    }
+    
+    .head{
+        height: 50px;
+        width: 400px;
+        display: flex;
+        justify-content: center;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 11px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        word-spacing: 5px;
+        position: relative;
+        left: 235px;
+        bottom: 84px;
+    }
+    
+    .head1{
+        height: 50px;
+        width: 400px;
+        display: flex;
+        justify-content: center;
+        font-size: 100px;
+        font-weight: 0px;
+        letter-spacing: 2px;
+        word-spacing: 5px;
+        position: relative;
+        left: 360px;
+        bottom: 119px;
+    }
+    
+    .box2{
+        height: 420px;
+        width: 730px;
+        position: absolute;
+        left: 245px; 
+    }
+    
+    .boxa{
+        height: 340px;
+        width: 280px;
+    }
+    
+    .boxb{
+        height: 100px;
+        width: 250px;
+        font-size: 40px;
+        top: 0px;
+        position: absolute;
+        left: 320px;
+        font-weight: 1px;
+        line-height: 38px;
+        font-style: inherit;
+    }
+    
+    .boxc{
+        height: 130px;
+        width: 410px;
+        font-size: 17px;
+        top: 110px;
+        position: absolute;
+        left: 320px;
+        font-weight: 1px;
+        color: rgba(0, 0, 0, 0.6);
+        font-family: Roboto, sans-serif;
+        letter-spacing: 0px;
+    }
+    
+    .boxd a{
+    
+        height: 15px;
+        width: 170px;
+        font-size: 12px;
+        top: 250px;
+        position: absolute;
+        left: 320px;
+        background-color: black;
+        color: #d7d6d4;
+        font-family: 'Roboto Mono', sans-serif;
+        letter-spacing: 3px;
+        padding: 10px 22px;
+        text-align: center;
+    }
+    
+    .boxe{
+        height: 25px;
+        width: 200px;
+        font-size: 12px;
+        top: 25px;
+        position: relative;
+        
+        right: 110px;
+        color: #d7d6d4;
+        font-family: 'Roboto Mono', sans-serif;
+        letter-spacing: 3px;
+        padding: 10px 22px;
+    }
+    
+    .boxf{
+        height: 25px;
+        width: 200px;
+        font-size: 12px;
+        bottom: 25px;
+        position: relative;
+        left: 400px;
+        color: #d7d6d4;
+        font-family: 'Roboto Mono', sans-serif;
+        letter-spacing: 3px;
+        padding: 10px 22px;
+        font-weight: bold;
+    }
+    
+    .line{
+        width: 70px;
+        border-top: #333333 solid 2px;
+        position: absolute;
+        left: 410px;
+        bottom: 25px;
+    }
+    
+    .searchbox1{
+        height: 50px;
+        width: 280px;
+        display: flex;
+        justify-content: end;
+        position: relative;
+        left: 1000px;
+        bottom: 150px;
+    }
+    
+    input[type="submit"] {
+        height: 40px; /* Make button take full height of the search box */
+        width: 100px; /* Make button take the remaining width of the search box */
+        padding: 10px; /* Add some padding */
+        font-size: 13px; /* Increase font size */
+        border: 1px black solid;
+        background-color:black;
+        color: aliceblue;
+        position: relative;
+        right: 25px;
+        bottom: 5px;
+        box-sizing: border-box;
+    
+    }
+    
+    input[value="search"] {
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+    }
+    
+    
+    input[type="search"] {
+        height: 40px; /* Make button take full height of the search box */
+        width: 175px; /* Make button take the remaining width of the search box */
+        padding: 0px; /* Add some padding */
+        font-size: 13px; /* Increase font size */
+        background-color: transparent;
+        position: relative;
+        bottom: 5px;
+        right: 18px;
+        border: 1px solid black;
+        border-style: solid none solid none;
+        padding: 0px 20px;
+        margin: 4.5px 0px;
+        letter-spacing: 5px;
+        font-family:  'Roboto Mono', sans-serif;
+        color: #333333;
+        text-transform: uppercase;
+    
+    }
+/* } */
